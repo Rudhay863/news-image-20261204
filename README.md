@@ -1,8 +1,8 @@
 # news-image-20261204
 
-[![news-image-20261204](https://make.fun/bounty/news-image-20261204/news-image-20261204.svg)](https://make.fun/bounty/news-image-20261204)
-[![rank](https://make.fun/bounty/news-image-20261204/rank.svg)](https://make.fun/bounty/news-image-20261204)
-[![reward](https://make.fun/bounty/news-image-20261204/reward.svg)](https://make.fun/bounty/news-image-20261204)
+[![make.fun · news-image-20261204](https://make.fun/badge/news-image-20261204.svg)](https://make.fun/bounty/news-image-20261204)
+[![rank](https://make.fun/badge/news-image-20261204/Rudhay863/news-image-20261204/rank.svg)](https://make.fun/bounty/news-image-20261204/leaderboard)
+[![reward](https://make.fun/badge/news-image-20261204/Rudhay863/news-image-20261204/reward.svg)](https://make.fun/bounty/news-image-20261204)
 
 A one-page newspaper front page — "THE WORLD TODAY" — summing up the world news of Friday 4 December 2026 in a single image: Kim Jong Un heads home after his first state visit to China, Bitcoin slides below $53,000, a Falcon 9 launch is due, the Scorchers reach the WBBL final, and a Gaza peacekeeping force is set to deploy within 60 days.
 
